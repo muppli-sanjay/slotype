@@ -1,0 +1,34 @@
+.toggle {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.option {
+  padding: 0.35rem 0.8rem;
+  border: 0;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+
+  &:not(:first-child) {
+    border-left: 1px solid var(--border);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: -3px;
+  }
+
+  @media (pointer: coarse) {
+    min-height: 2.75rem;
+  }
+}
+
+.active {
+  background: var(--focus);
+  color: var(--on-focus);
+}

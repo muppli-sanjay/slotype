@@ -1,0 +1,47 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.9rem;
+  background: var(--surface);
+  border: 2px solid var(--focus);
+  border-radius: 0.75rem;
+}
+
+.title {
+  font-size: 1rem;
+}
+
+.fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.verdict {
+  min-height: 1.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.ok {
+  color: var(--valid);
+}
+
+.bad {
+  color: var(--invalid);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

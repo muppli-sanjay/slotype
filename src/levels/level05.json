@@ -1,0 +1,17 @@
+{
+  "id": 5,
+  "title": "Under maintenance",
+  "tip": "Hatched cells are blocked for maintenance. Nothing can be placed on them.",
+  "slotCount": 6,
+  "rooms": [
+    { "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [{ "start": 3, "end": 4 }] },
+    { "id": "class", "name": "Classroom 4B", "capacity": 20, "blocked": [] }
+  ],
+  "bookings": [
+    { "id": "b1", "title": "Stage setup", "duration": 3, "seats": 35 },
+    { "id": "b2", "title": "Sound check", "duration": 2, "seats": 30 },
+    { "id": "b3", "title": "Banner making", "duration": 2, "seats": 15 },
+    { "id": "b4", "title": "Treasure hunt planning", "duration": 2, "seats": 10 },
+    { "id": "b5", "title": "Lost and found desk", "duration": 1, "seats": 18 }
+  ]
+}

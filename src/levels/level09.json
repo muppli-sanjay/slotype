@@ -1,0 +1,21 @@
+{
+  "id": 9,
+  "title": "Three's a crowd",
+  "tip": "Three rooms with different sizes and gaps. Small cards fit anywhere, so be careful where they go.",
+  "slotCount": 6,
+  "priorityCutoff": 3,
+  "moveLimit": 8,
+  "rooms": [
+    { "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [{ "start": 5, "end": 6 }] },
+    { "id": "lab", "name": "Computer Lab", "capacity": 25, "blocked": [{ "start": 2, "end": 3 }] },
+    { "id": "studio", "name": "Studio", "capacity": 12, "blocked": [] }
+  ],
+  "bookings": [
+    { "id": "b1", "title": "Grand opening speech", "duration": 3, "seats": 38 },
+    { "id": "b2", "title": "Fashion show lineup", "duration": 2, "seats": 32 },
+    { "id": "b3", "title": "Hackathon demos", "duration": 3, "seats": 22 },
+    { "id": "b4", "title": "Photography walk briefing", "duration": 2, "seats": 20 },
+    { "id": "b5", "title": "Emcee rehearsal", "duration": 3, "seats": 10, "priority": true },
+    { "id": "b6", "title": "Poetry open mic", "duration": 2, "seats": 8 }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": 2,
+  "title": "Not all meetings are equal",
+  "tip": "Cards come in different lengths. A 3h card needs 3 free rows in a row.",
+  "slotCount": 8,
+  "rooms": [{ "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [] }],
+  "bookings": [
+    { "id": "b1", "title": "Annual day rehearsal", "duration": 3, "seats": 35 },
+    { "id": "b2", "title": "Drama club finals", "duration": 2, "seats": 30 },
+    { "id": "b3", "title": "Lunch with the sponsors", "duration": 1, "seats": 15 }
+  ]
+}

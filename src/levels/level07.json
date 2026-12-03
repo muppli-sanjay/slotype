@@ -1,0 +1,19 @@
+{
+  "id": 7,
+  "title": "Every move counts",
+  "tip": "You only have 8 moves. Placing or moving a card costs one, and undo doesn't refund it.",
+  "slotCount": 7,
+  "moveLimit": 8,
+  "rooms": [
+    { "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [] },
+    { "id": "seminar", "name": "Seminar Room", "capacity": 20, "blocked": [] }
+  ],
+  "bookings": [
+    { "id": "b1", "title": "Welcome speech", "duration": 3, "seats": 35 },
+    { "id": "b2", "title": "Orchestra tuning", "duration": 2, "seats": 30 },
+    { "id": "b3", "title": "Chief guest arrival", "duration": 1, "seats": 38 },
+    { "id": "b4", "title": "Workshop on nothing", "duration": 3, "seats": 18 },
+    { "id": "b5", "title": "Sketching meetup", "duration": 2, "seats": 15 },
+    { "id": "b6", "title": "Water cooler summit", "duration": 1, "seats": 12 }
+  ]
+}

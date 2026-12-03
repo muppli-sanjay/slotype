@@ -1,0 +1,14 @@
+{
+  "id": 3,
+  "title": "Squeeze it all in",
+  "tip": "Only one free row is left. Scattered gaps can leave no room for the longer cards.",
+  "slotCount": 8,
+  "rooms": [{ "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [] }],
+  "bookings": [
+    { "id": "b1", "title": "Rangoli setup crew", "duration": 2, "seats": 25 },
+    { "id": "b2", "title": "Mime troupe, loudly", "duration": 2, "seats": 30 },
+    { "id": "b3", "title": "Photo booth testing", "duration": 1, "seats": 10 },
+    { "id": "b4", "title": "Volunteer briefing", "duration": 1, "seats": 20 },
+    { "id": "b5", "title": "Samosa logistics", "duration": 1, "seats": 8 }
+  ]
+}

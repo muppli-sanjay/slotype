@@ -1,0 +1,31 @@
+{
+  "id": 10,
+  "title": "Festival day",
+  "tip": "Every room is packed to the brim. Priority cards must finish by 13:00. Good luck, coordinator.",
+  "slotCount": 8,
+  "priorityCutoff": 4,
+  "moveLimit": 10,
+  "rooms": [
+    { "id": "hall", "name": "Main Hall", "capacity": 50, "blocked": [{ "start": 3, "end": 4 }] },
+    {
+      "id": "lab",
+      "name": "Computer Lab",
+      "capacity": 30,
+      "blocked": [
+        { "start": 0, "end": 1 },
+        { "start": 6, "end": 7 }
+      ]
+    },
+    { "id": "green", "name": "Green Room", "capacity": 15, "blocked": [] }
+  ],
+  "bookings": [
+    { "id": "b1", "title": "Fest inauguration", "duration": 4, "seats": 45 },
+    { "id": "b2", "title": "Chief guest keynote", "duration": 3, "seats": 40 },
+    { "id": "b3", "title": "Judges briefing (urgent)", "duration": 3, "seats": 28, "priority": true },
+    { "id": "b4", "title": "Inter-college quiz", "duration": 2, "seats": 25 },
+    { "id": "b5", "title": "Sponsor meet and greet", "duration": 1, "seats": 20 },
+    { "id": "b6", "title": "Volunteer huddle", "duration": 3, "seats": 14 },
+    { "id": "b7", "title": "Lost property tribunal", "duration": 3, "seats": 10 },
+    { "id": "b8", "title": "Cake cutting committee", "duration": 2, "seats": 8 }
+  ]
+}

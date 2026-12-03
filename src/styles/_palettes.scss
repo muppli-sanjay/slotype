@@ -1,0 +1,42 @@
+// Light and dark color sets as mixins, so global.scss can apply the dark
+// set in two places (OS preference, and the manual toggle) without repeating it.
+
+@mixin light {
+  --bg: #f7f5ef;
+  --text: #1d1d1f;
+  --muted: #6b6b70;
+  --surface: #ffffff;
+  --surface-strong: #ece8dc;
+  --border: #d8d3c4;
+  --card: #e8f0ff;
+  --card-border: #9db8ee;
+  --priority: #8a6200;
+  --priority-bg: #fff6d6;
+  --blocked: #d9d4c7;
+  --valid: #1f7a44;
+  --valid-bg: rgba(46, 158, 91, 0.28);
+  --invalid: #b3261e;
+  --invalid-bg: rgba(214, 69, 69, 0.28);
+  --focus: #3b6fe0;
+  --on-focus: #ffffff;
+}
+
+@mixin dark {
+  --bg: #14161a;
+  --text: #ececf0;
+  --muted: #a3a7b3;
+  --surface: #1e2127;
+  --surface-strong: #2a2e36;
+  --border: #3b404a;
+  --card: #223250;
+  --card-border: #5578b8;
+  --priority: #f0b429;
+  --priority-bg: #3a3016;
+  --blocked: #3b404a;
+  --valid: #5fd08a;
+  --valid-bg: rgba(95, 208, 138, 0.25);
+  --invalid: #ff8a80;
+  --invalid-bg: rgba(255, 138, 128, 0.25);
+  --focus: #8fb0ff;
+  --on-focus: #0b1020;
+}

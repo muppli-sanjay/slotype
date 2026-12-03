@@ -1,0 +1,153 @@
+.scroll {
+  overflow-x: auto;
+}
+
+.timetable {
+  display: grid;
+  gap: 2px;
+  min-width: min-content;
+  background: var(--border);
+  border: 2px solid var(--border);
+  border-radius: 0.75rem;
+  // `clip` (not `hidden`) keeps rounded corners without breaking position: sticky.
+  overflow: clip;
+}
+
+.corner,
+.roomHeader,
+.timeLabel {
+  background: var(--surface-strong);
+}
+
+// The time column stays visible while the grid scrolls sideways on small screens.
+.corner,
+.timeLabel {
+  position: sticky;
+  left: 0;
+  z-index: 3;
+}
+
+.corner {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.roomHeader {
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem 0.75rem;
+
+  @media (max-width: 40rem) {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.85rem;
+  }
+}
+
+.capacity {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.timeLabel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 0.75rem;
+
+  @media (max-width: 40rem) {
+    font-size: 0.7rem;
+  }
+}
+
+.cell {
+  background: var(--surface);
+}
+
+.blocked {
+  background:
+    repeating-linear-gradient(
+      45deg,
+      var(--blocked),
+      var(--blocked) 6px,
+      transparent 6px,
+      transparent 12px
+    ),
+    var(--surface);
+}
+
+.placement {
+  min-height: 0;
+  padding: 2px;
+  background: var(--surface);
+  z-index: 1;
+  animation: snap 0.2s ease-out;
+}
+
+/* Green/red preview. pointer-events: none so it never blocks the drag. */
+.preview {
+  z-index: 2;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  border: 2px solid;
+  border-radius: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.previewValid {
+  background: var(--valid-bg);
+  border-color: var(--valid);
+  color: var(--valid);
+}
+
+.previewInvalid {
+  background: var(--invalid-bg);
+  border-color: var(--invalid);
+  color: var(--invalid);
+}
+
+/* A card settles into its spot with a tiny overshoot. */
+@keyframes snap {
+  0% {
+    transform: scale(0.9);
+  }
+  60% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Rejected drop: shake, then fade out. */
+.flash {
+  animation: flash 0.7s ease-out forwards;
+}
+
+@keyframes flash {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  15% {
+    transform: translateX(-4px);
+  }
+  30% {
+    transform: translateX(4px);
+  }
+  45% {
+    transform: translateX(-3px);
+  }
+  60% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+  }
+}

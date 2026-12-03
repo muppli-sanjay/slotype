@@ -1,0 +1,36 @@
+.card {
+  height: 100%;
+  padding: 0.35rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.25rem;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-radius: 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.2;
+}
+
+.priority {
+  background: var(--priority-bg);
+  border-color: var(--priority);
+}
+
+.title {
+  font-weight: 600;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.6rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+
+.badge {
+  color: var(--priority);
+  font-weight: 600;
+}

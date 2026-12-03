@@ -1,0 +1,19 @@
+{
+  "id": 6,
+  "title": "VIP treatment",
+  "tip": "Priority cards (★) must finish by 12:00. Make room for them early.",
+  "slotCount": 6,
+  "priorityCutoff": 3,
+  "rooms": [
+    { "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [] },
+    { "id": "class", "name": "Classroom 4B", "capacity": 20, "blocked": [] }
+  ],
+  "bookings": [
+    { "id": "b1", "title": "Principal needs the hall, no exceptions", "duration": 2, "seats": 35, "priority": true },
+    { "id": "b2", "title": "Dance club, again", "duration": 3, "seats": 30 },
+    { "id": "b3", "title": "Chai stall inventory", "duration": 1, "seats": 10 },
+    { "id": "b4", "title": "Robotics demo (sparks expected)", "duration": 2, "seats": 15 },
+    { "id": "b5", "title": "Quiet study group (not quiet)", "duration": 2, "seats": 12 },
+    { "id": "b6", "title": "Lost ID card enquiry", "duration": 1, "seats": 18 }
+  ]
+}

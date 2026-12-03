@@ -1,0 +1,24 @@
+.draggable {
+  height: 100%;
+  border-radius: 0.5rem;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+
+  &:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: -3px;
+  }
+}
+
+/* Chosen in the placement panel. */
+.selected {
+  outline: 3px solid var(--focus);
+  outline-offset: -3px;
+}
+
+/* The original stays visible but faded while its copy is being dragged. */
+.dragging {
+  opacity: 0.35;
+}

@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "title": "First day on the job",
+  "tip": "Drag each request into the Main Hall. Cards can't overlap.",
+  "slotCount": 4,
+  "rooms": [{ "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [] }],
+  "bookings": [
+    { "id": "b1", "title": "Assembly rehearsal", "duration": 1, "seats": 30 },
+    { "id": "b2", "title": "Quiz club finals", "duration": 1, "seats": 20 },
+    { "id": "b3", "title": "Dance club, again", "duration": 1, "seats": 15 },
+    { "id": "b4", "title": "Tea break (non-negotiable)", "duration": 1, "seats": 10 }
+  ]
+}

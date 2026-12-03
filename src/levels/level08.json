@@ -1,0 +1,19 @@
+{
+  "id": 8,
+  "title": "Everything at once",
+  "tip": "Capacity, maintenance, a priority card and a move limit. All together now.",
+  "slotCount": 6,
+  "priorityCutoff": 3,
+  "moveLimit": 7,
+  "rooms": [
+    { "id": "hall", "name": "Main Hall", "capacity": 40, "blocked": [{ "start": 3, "end": 4 }] },
+    { "id": "lab", "name": "Computer Lab", "capacity": 20, "blocked": [{ "start": 0, "end": 1 }] }
+  ],
+  "bookings": [
+    { "id": "b1", "title": "Stage crew call", "duration": 3, "seats": 35 },
+    { "id": "b2", "title": "Band soundcheck", "duration": 2, "seats": 30 },
+    { "id": "b3", "title": "Chief guest rehearsal", "duration": 2, "seats": 18, "priority": true },
+    { "id": "b4", "title": "Hackathon kickoff", "duration": 2, "seats": 15 },
+    { "id": "b5", "title": "Printer troubles", "duration": 1, "seats": 10 }
+  ]
+}
